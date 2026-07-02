@@ -1,6 +1,6 @@
 module plandex-server
 
-go 1.23.3
+go 1.25.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1
@@ -31,8 +31,8 @@ require (
 	github.com/shopspring/decimal v1.4.0 // indirect
 	github.com/tadvi/systray v0.0.0-20190226123456-11a2b8fa57af // indirect
 	go.uber.org/atomic v1.11.0 // indirect
-	golang.org/x/image v0.27.0 // indirect
-	golang.org/x/sys v0.33.0 // indirect
+	golang.org/x/image v0.38.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
@@ -47,7 +47,7 @@ require (
 	github.com/smacker/go-tree-sitter v0.0.0-20240827094217-dd81d9e9be82
 	github.com/stretchr/testify v1.10.0
 	golang.org/x/mod v0.21.0
-	golang.org/x/net v0.40.0
+	golang.org/x/net v0.55.0
 )
 
 replace plandex-shared => ../shared
